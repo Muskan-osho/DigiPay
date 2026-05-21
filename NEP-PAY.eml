@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component LANGUAGE_LEVEL="JDK_14" inheritJdk="true">
+	<output-test url="file://$MODULE_DIR$/Nep-Pay/target/test-classes"/>
+	<contentEntry url="file://$MODULE_DIR$/Nep-Pay">
+		<testFolder url="file://$MODULE_DIR$/Nep-Pay/src/test/java"/>
+		<testFolder url="file://$MODULE_DIR$/Nep-Pay/src/test/resources"/>
+		<excludeFolder url="file://$MODULE_DIR$/Nep-Pay/target"/>
+	</contentEntry>
+	<lib name="Maven: jakarta.servlet:jakarta.servlet-api:6.0.0" scope="PROVIDED"/>
+	<lib name="Maven: jakarta.servlet.jsp:jakarta.servlet.jsp-api:3.1.1" scope="PROVIDED"/>
+	<lib name="Maven: junit:junit:3.8.1" scope="TEST"/>
+	<levels>
+		<level name="Maven: jakarta.servlet:jakarta.servlet-api:6.0.0" value="project"/>
+		<level name="Maven: jakarta.servlet.jsp:jakarta.servlet.jsp-api:3.1.1" value="project"/>
+		<level name="Maven: com.mysql:mysql-connector-j:9.0.0" value="project"/>
+		<level name="Maven: com.google.protobuf:protobuf-java:4.26.1" value="project"/>
+		<level name="Maven: jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.0" value="project"/>
+		<level name="Maven: jakarta.el:jakarta.el-api:5.0.0" value="project"/>
+		<level name="Maven: org.glassfish.web:jakarta.servlet.jsp.jstl:3.0.1" value="project"/>
+		<level name="Maven: junit:junit:3.8.1" value="project"/>
+	</levels>
+</component>

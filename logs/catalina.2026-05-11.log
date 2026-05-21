@@ -1,0 +1,615 @@
+11-May-2026 13:05:00.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 13:05:00.480 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 13:05:00.481 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 13:05:00.482 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 13:05:00.482 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 13:05:00.482 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 13:05:00.482 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 13:05:00.483 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 13:05:00.484 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 13:05:00.484 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:05:00.484 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:05:00.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 13:05:00.505 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 13:05:00.505 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 13:05:00.505 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 13:05:00.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 13:05:00.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:05:00.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:05:00.508 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 13:05:00.509 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 13:05:00.509 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 13:05:00.509 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=63906
+11-May-2026 13:05:00.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 13:05:00.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 13:05:00.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 13:05:00.517 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 13:05:01.216 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:05:01.255 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1188] milliseconds
+11-May-2026 13:05:01.379 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 13:05:01.380 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 13:05:01.414 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 13:05:03.148 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 13:05:03.260 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [1,846] ms
+11-May-2026 13:05:03.266 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:05:03.295 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2037] milliseconds
+11-May-2026 13:05:12.699 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 13:13:09.877 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:13:09.899 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 13:13:10.056 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:13:10.079 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:25:45.835 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 13:25:45.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 13:25:45.847 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 13:25:45.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 13:25:45.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 13:25:45.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 13:25:45.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 13:25:45.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 13:25:45.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 13:25:45.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:25:45.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:25:45.871 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 13:25:45.871 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 13:25:45.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 13:25:45.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 13:25:45.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 13:25:45.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:25:45.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:25:45.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 13:25:45.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 13:25:45.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 13:25:45.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=56420
+11-May-2026 13:25:45.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 13:25:45.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 13:25:45.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 13:25:45.886 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 13:25:46.570 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:25:46.611 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1165] milliseconds
+11-May-2026 13:25:46.755 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 13:25:46.756 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 13:25:46.785 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 13:25:48.204 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 13:25:48.277 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [1,492] ms
+11-May-2026 13:25:48.287 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:25:48.321 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1707] milliseconds
+11-May-2026 13:25:51.097 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 13:48:08.866 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:48:08.944 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 13:48:09.103 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:48:09.120 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:48:16.758 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 13:48:16.767 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 13:48:16.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 13:48:16.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 13:48:16.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 13:48:16.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 13:48:16.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 13:48:16.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 13:48:16.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 13:48:16.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:48:16.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=49971
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 13:48:16.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 13:48:16.784 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 13:48:17.162 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:48:17.180 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [664] milliseconds
+11-May-2026 13:48:17.253 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 13:48:17.253 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 13:48:17.267 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 13:48:18.106 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 13:48:18.160 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [892] ms
+11-May-2026 13:48:18.167 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:48:18.191 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1011] milliseconds
+11-May-2026 13:48:20.720 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 13:49:02.248 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:49:02.251 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 13:49:02.263 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:49:02.290 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:49:04.484 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 13:49:04.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 13:49:04.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 13:49:04.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 13:49:04.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 13:49:04.492 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 13:49:04.493 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 13:49:04.493 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 13:49:04.493 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 13:49:04.493 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:49:04.494 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:49:04.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 13:49:04.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 13:49:04.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 13:49:04.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 13:49:04.508 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=64057
+11-May-2026 13:49:04.508 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 13:49:04.508 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 13:49:04.508 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 13:49:04.512 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 13:49:04.937 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:49:04.970 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [830] milliseconds
+11-May-2026 13:49:05.076 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 13:49:05.077 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 13:49:05.098 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 13:49:05.892 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 13:49:05.940 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [841] ms
+11-May-2026 13:49:05.946 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:49:05.965 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [991] milliseconds
+11-May-2026 13:49:09.261 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 13:52:45.782 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:52:45.787 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 13:52:45.807 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:52:45.827 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:52:56.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:52:56.847 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 13:52:56.847 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 13:52:56.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 13:52:56.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 13:52:56.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 13:52:56.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:52:56.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:52:56.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 13:52:56.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 13:52:56.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 13:52:56.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=63811
+11-May-2026 13:52:56.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 13:52:56.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 13:52:56.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 13:52:56.857 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 13:52:57.211 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:52:57.229 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [639] milliseconds
+11-May-2026 13:52:57.294 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 13:52:57.294 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 13:52:57.311 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 13:52:58.063 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 13:52:58.114 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [804] ms
+11-May-2026 13:52:58.121 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:52:58.140 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [910] milliseconds
+11-May-2026 13:53:00.389 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 13:55:54.557 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:55:54.560 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 13:55:54.573 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:55:54.596 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:56:21.743 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 13:56:21.753 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 13:56:21.753 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 13:56:21.753 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 13:56:21.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 13:56:21.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 13:56:21.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 13:56:21.754 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 13:56:21.755 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 13:56:21.755 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:56:21.755 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:56:21.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 13:56:21.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 13:56:21.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 13:56:21.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 13:56:21.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=55687
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 13:56:21.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 13:56:21.774 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 13:56:22.260 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:56:22.286 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [808] milliseconds
+11-May-2026 13:56:22.388 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 13:56:22.389 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 13:56:22.405 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 13:56:23.428 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 13:56:23.482 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [1,076] ms
+11-May-2026 13:56:23.487 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 13:56:23.513 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1226] milliseconds
+11-May-2026 13:56:26.571 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 14:00:37.918 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:00:37.921 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 14:00:37.935 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:00:37.962 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:00:41.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 14:00:41.855 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 14:00:41.856 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 14:00:41.856 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 14:00:41.856 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 14:00:41.857 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 14:00:41.857 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 14:00:41.857 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 14:00:41.857 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 14:00:41.858 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:00:41.858 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:00:41.866 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=63609
+11-May-2026 14:00:41.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 14:00:41.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 14:00:41.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 14:00:41.871 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 14:00:42.249 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:00:42.267 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [607] milliseconds
+11-May-2026 14:00:42.346 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 14:00:42.347 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 14:00:42.357 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 14:00:43.203 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 14:00:43.258 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [901] ms
+11-May-2026 14:00:43.265 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:00:43.287 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1017] milliseconds
+11-May-2026 14:00:46.436 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 14:04:37.979 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:04:37.983 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 14:04:37.997 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:04:38.012 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:41:25.423 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 14:41:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 14:41:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 14:41:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 14:41:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 14:41:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 14:41:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 14:41:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 14:41:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 14:41:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:41:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:41:25.450 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 14:41:25.450 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 14:41:25.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 14:41:25.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 14:41:25.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=56267
+11-May-2026 14:41:25.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 14:41:25.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 14:41:25.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 14:41:25.468 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 14:41:25.882 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:41:25.908 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [742] milliseconds
+11-May-2026 14:41:25.975 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 14:41:25.975 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 14:41:25.991 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 14:41:26.917 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 14:41:26.972 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [979] ms
+11-May-2026 14:41:26.976 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:41:27.001 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1091] milliseconds
+11-May-2026 14:41:29.583 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 14:46:51.046 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:46:51.049 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 14:46:51.067 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:46:51.083 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:46:54.908 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 14:46:54.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 14:46:54.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 14:46:54.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 14:46:54.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 14:46:54.919 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 14:46:54.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 14:46:54.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 14:46:54.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 14:46:54.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:46:54.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:46:54.937 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 14:46:54.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 14:46:54.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 14:46:54.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 14:46:54.938 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=50723
+11-May-2026 14:46:54.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 14:46:54.940 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 14:46:54.940 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 14:46:54.952 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 14:46:55.421 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:46:55.448 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [741] milliseconds
+11-May-2026 14:46:55.534 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 14:46:55.534 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 14:46:55.548 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 14:46:56.469 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 14:46:56.512 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [963] ms
+11-May-2026 14:46:56.515 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:46:56.533 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1082] milliseconds
+11-May-2026 14:46:58.691 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 14:51:49.390 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:51:49.393 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 14:51:49.404 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:51:49.424 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:51:54.091 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 14:51:54.099 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 14:51:54.099 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 14:51:54.100 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 14:51:54.100 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 14:51:54.100 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 14:51:54.100 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 14:51:54.100 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 14:51:54.101 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 14:51:54.102 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:51:54.102 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 14:51:54.118 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 14:51:54.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 14:51:54.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 14:51:54.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=60962
+11-May-2026 14:51:54.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 14:51:54.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 14:51:54.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 14:51:54.128 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 14:51:54.493 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:51:54.511 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [638] milliseconds
+11-May-2026 14:51:54.579 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 14:51:54.579 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 14:51:54.593 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 14:51:55.425 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 14:51:55.494 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [901] ms
+11-May-2026 14:51:55.504 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:51:55.526 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1013] milliseconds
+11-May-2026 14:51:57.826 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 14:52:57.948 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:52:57.951 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 14:52:57.961 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 14:52:57.966 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:02:03.382 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 15:02:03.393 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 15:02:03.394 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 15:02:03.394 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 15:02:03.394 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 15:02:03.394 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 15:02:03.394 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 15:02:03.395 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 15:02:03.395 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 15:02:03.395 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:02:03.395 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:02:03.405 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 15:02:03.406 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 15:02:03.406 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 15:02:03.406 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 15:02:03.406 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 15:02:03.406 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:02:03.406 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:02:03.407 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 15:02:03.407 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 15:02:03.407 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 15:02:03.407 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=52940
+11-May-2026 15:02:03.407 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 15:02:03.408 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 15:02:03.408 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 15:02:03.412 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 15:02:03.812 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:02:03.831 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [727] milliseconds
+11-May-2026 15:02:03.918 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 15:02:03.919 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 15:02:03.936 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 15:02:04.766 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 15:02:04.860 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [922] ms
+11-May-2026 15:02:04.870 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:02:04.914 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1080] milliseconds
+11-May-2026 15:02:06.749 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 15:05:08.763 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:05:08.766 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 15:05:08.786 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:05:08.795 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:05:15.806 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 15:05:15.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 15:05:15.817 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 15:05:15.818 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:05:15.819 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:05:15.834 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 15:05:15.834 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 15:05:15.834 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 15:05:15.834 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 15:05:15.835 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 15:05:15.835 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:05:15.837 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:05:15.837 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 15:05:15.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 15:05:15.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 15:05:15.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=58886
+11-May-2026 15:05:15.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 15:05:15.839 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 15:05:15.839 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 15:05:15.844 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 15:05:16.223 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:05:16.244 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [676] milliseconds
+11-May-2026 15:05:16.331 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 15:05:16.331 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 15:05:16.350 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 15:05:17.119 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 15:05:17.174 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [822] ms
+11-May-2026 15:05:17.178 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:05:17.195 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [948] milliseconds
+11-May-2026 15:05:19.406 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 15:27:35.156 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:27:35.181 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 15:27:35.346 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:27:35.373 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:27:56.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 15:27:56.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 15:27:56.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 15:27:56.512 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 15:27:56.512 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 15:27:56.512 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 15:27:56.512 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 15:27:56.512 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 15:27:56.513 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 15:27:56.513 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:27:56.513 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:27:56.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 15:27:56.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 15:27:56.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 15:27:56.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 15:27:56.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 15:27:56.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:27:56.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:27:56.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 15:27:56.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 15:27:56.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 15:27:56.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=64549
+11-May-2026 15:27:56.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 15:27:56.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 15:27:56.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 15:27:56.540 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 15:27:57.027 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:27:57.055 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [980] milliseconds
+11-May-2026 15:27:57.180 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 15:27:57.180 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 15:27:57.205 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 15:27:58.184 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 15:27:58.235 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [1,029] ms
+11-May-2026 15:27:58.240 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:27:58.260 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1202] milliseconds
+11-May-2026 15:28:01.674 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 15:33:45.972 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:33:45.980 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 15:33:46.015 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:33:46.023 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:33:55.907 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 15:33:55.912 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 15:33:55.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 15:33:55.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 15:33:55.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 15:33:55.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 15:33:55.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 15:33:55.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 15:33:55.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 15:33:55.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:33:55.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:33:55.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 15:33:55.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 15:33:55.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 15:33:55.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=53318
+11-May-2026 15:33:55.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 15:33:55.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 15:33:55.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 15:33:55.934 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 15:33:56.328 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:33:56.358 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [705] milliseconds
+11-May-2026 15:33:56.426 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 15:33:56.426 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 15:33:56.436 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 15:33:57.165 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 15:33:57.211 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [774] ms
+11-May-2026 15:33:57.216 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:33:57.234 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [875] milliseconds
+11-May-2026 15:34:00.006 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 15:38:49.057 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:38:49.059 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 15:38:49.069 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:38:49.073 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:38:52.668 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+11-May-2026 15:38:52.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+11-May-2026 15:38:52.675 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+11-May-2026 15:38:52.676 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-May-2026 15:38:52.676 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-May-2026 15:38:52.676 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-May-2026 15:38:52.676 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\Dell\.jdks\ms-21.0.10
+11-May-2026 15:38:52.676 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+11-May-2026 15:38:52.676 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-May-2026 15:38:52.677 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:38:52.677 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:38:52.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-May-2026 15:38:52.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-May-2026 15:38:52.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Dell\Downloads\apache-tomcat-10.1.52
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\temp
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\logging.properties
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.3\lib\idea_rt.jar=51384
+11-May-2026 15:38:52.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-May-2026 15:38:52.692 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+11-May-2026 15:38:52.692 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+11-May-2026 15:38:52.695 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\Dell\.jdks\ms-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Python314\Scripts\;C:\Python314\;D:\app\oracle\product\11.2.0\server\bin;;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\ProgramData\chocolatey\bin;D:\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Dell\AppData\Local\Microsoft\WindowsApps;C:\Users\Dell\AppData\Local\Programs\Microsoft VS Code\bin;D:\app\Git\cmd;C:\Users\Dell\AppData\Roaming\npm;C:\Users\Dell\AppData\Local\Python\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;;.]
+11-May-2026 15:38:53.059 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:38:53.076 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [618] milliseconds
+11-May-2026 15:38:53.139 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-May-2026 15:38:53.139 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+11-May-2026 15:38:53.152 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml]
+11-May-2026 15:38:53.904 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-May-2026 15:38:53.950 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\OneDrive\Desktop\NEP-PAY\Nep-Pay\conf\Catalina\localhost\Nep-Pay.xml] has finished in [798] ms
+11-May-2026 15:38:53.955 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:38:53.971 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [893] milliseconds
+11-May-2026 15:38:56.966 INFO [http-nio-8083-exec-1] org.apache.tomcat.util.http.parser.Cookie.logInvalidHeader A cookie header was received [g_state={"i_l":0,"i_ll":1777743976310,"i_b":"2NifY3TuDtTwryu/ymNstSQSfZUY84FQyz9s1CC3N7M","i_e":{"enable_itp_optimization":20},"i_et":1777743976163};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+11-May-2026 15:46:21.730 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:46:21.743 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-May-2026 15:46:21.800 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8083"]
+11-May-2026 15:46:21.821 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8083"]

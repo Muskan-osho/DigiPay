@@ -1,0 +1,191 @@
+:root {
+    /* Light Mode Colors */
+    --text-main: #112b77;
+    --text-body: #2c2e2f;
+    --bg-page: #ffffff;
+    --bg-card: #ffffff;
+    --border-color: #dcdce0;
+}
+
+body.dark-mode {
+
+    --text-main: #ffffff !important;
+    --text-body: #e0e0e0 !important;
+    --bg-page: #121212 !important;
+    --bg-card: #1e1e1e !important;
+    --border-color: #444444 !important;
+}
+
+body {
+    background-color: var(--bg-page); /* FIXED: Uses variable instead of #ffffff */
+    color: var(--text-body);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin: 0;
+    transition: background 0.3s ease;
+}
+
+h1, h2, h3, strong, p, label, .sidebar-item {
+    color: var(--text-main) !important;
+}
+
+.setting-card, .settings-content, .settings-sidebar, .login-container {
+    background-color: var(--bg-card) !important;
+}
+
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--text-main);
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+input[type="email"], input[type="password"], input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    border-radius: 5px;
+}
+
+.divider {
+    margin: 30px 0;
+    position: relative;
+    border-top: 1px solid var(--border-color);
+}
+
+.divider span {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--bg-page);
+    padding: 0 15px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    max-width: 100%;
+}
+
+.nav-btn {
+    padding: 8px 25px;
+    border-radius: 25px; /
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-login-nav {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1.5px solid var(--text-main);
+    margin-right: 15px;
+}
+
+.btn-signup-nav {
+    background-color: #0070ba;
+    color: white !important;
+    border: 1.5px solid #0070ba;
+}
+
+.btn-signup-nav:hover {
+    background-color: #005ea6;
+}
+
+.notification-modal-box {
+    background: #001c3d !important;
+    border-radius: 16px !important;
+    padding: 40px 24px 24px 24px !important;
+    max-width: 550px !important;
+    width: 90% !important;
+    position: relative !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+.notification-modal-box h1,
+.notification-modal-box h2,
+.notification-modal-box .panel-header h1,
+.notification-modal-box .panel-header h2 {
+    color: #ffffff !important;
+    margin: 0;
+}
+
+.notification-modal-box .mark-read-btn {
+    color: #00e5ff !important;
+    background: none;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.notification-modal-box .modal-close-x,
+.notification-modal-box .panel-close-x-btn {
+    position: absolute !important;
+    top: 15px !important;
+    right: 15px !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+    border: none !important;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 0.9rem !important;
+    transition: background 0.2s !important;
+    z-index: 100 !important;
+}
+
+.notification-modal-box .modal-close-x:hover,
+.notification-modal-box .panel-close-x-btn:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+.header-action-item {
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.header-action-item .fa-bell {
+    color: #0070ba;
+    font-size: 1.4rem;
+}
+
+.noti-numeric-badge {
+    position: absolute !important;
+    top: -4px !important;
+    right: -6px !important;
+    background-color: #ff2d55 !important;
+    color: #ffffff !important;
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15) !important;
+    padding: 0 2px !important;
+    box-sizing: content-box !important;
+}
